@@ -1,0 +1,8 @@
+node_modules
+dist
+.DS_Store
+*.local
+.gravitas
+.agents
+skills-lock.json
+skillswap-source-2601040009.zip
